@@ -2,7 +2,7 @@
 
 **Five impossible values pushed the average teamwork rating to 10.72 on a five-point scale. After cleaning it was 2.71, and no employee record was dropped.**
 
-[Interactive case study (Indonesian)](https://prixanss.github.io/#karya-digipeople) · [Slide deck (PDF)](https://prixanss.github.io/berkas/digipeople.pdf)
+[Interactive case study (Indonesian)](https://diaznaufalargani.github.io/#karya-digipeople) · [Slide deck (PDF)](https://diaznaufalargani.github.io/berkas/digipeople.pdf)
 
 ![Average ratings before cleaning, between 10.00 and 24.55 on a five-point scale](images/averages.png)
 
